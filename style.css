@@ -1,0 +1,286 @@
+.texto-descricao h1, 
+.texto-descricao p {
+  margin: 0;
+}
+
+body {
+    font-family: sans-serif;
+    background-color: #eaf0ea;
+    color: #485974;
+    margin: 0;
+}
+
+.brand-logo{
+   height: 10%;
+   width: 10%; 
+   margin-left: 2%;
+}
+
+.landing-navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 35px;
+    border-bottom: 1px solid #cbd5e1;
+}
+
+.secundario {
+    text-decoration: none;
+    color: #485974;
+    border: 1px solid #94a3b8;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-weight: 600;
+}
+
+.secundario:hover{
+    background-color: #c1d7e27a;
+}
+
+.principal {
+    display: flex;
+    text-decoration: none;
+    background-color: #1e7faf;
+    color: #ffffff;
+    padding: 12px 30px;
+    border-radius: 10px;
+    font-weight: 600;
+}
+
+.pagina-descricao {
+    padding: 40px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.texto-descricao {
+    margin-left: 40px;
+    max-width: 450px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+}
+
+.Remediario-nome{
+    color: #1e7faf;
+    font-size: 40px;
+    text-decoration-line: underline;
+    }
+
+.descrição-site{
+    font-size: 20px;
+}
+
+.app-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+
+.nav-item.active {
+    border-color: #1e293b;
+    font-weight: 600;
+}
+
+.main-content {
+    padding: 25px 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.Summary-grid {
+    margin-left: 10%;
+    display: grid;
+    grid-template-columns: 400px 400px 400px;
+    gap: 100px;
+}
+
+.Summary-card {
+    background-color: #ffffff;
+    border-radius: 100px;
+    width: 150px;
+    height: 150px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.Summary-card:hover{
+    border-style: solid;
+    border-width: 2px;
+    border-color: #1e7faf;
+}
+
+.card-ajustes{
+    justify-items: center;
+    flex-direction: row;
+}
+
+.card-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.link-decoration{
+    text-decoration: none;
+    color: inherit;
+}
+
+.link-decoration:visited{
+    text-decoration: none;
+    color: inherit;
+}
+
+.sessão-de-medicamentos {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.lista-medicamentos {
+    list-style: none;
+    background-color: #ffffff;
+    border: 1px solid #94a3b8;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.item-med {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    padding: 14px 20px;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+.item-med:last-child {
+    border-bottom: none;
+}
+
+.check-circle {
+    width: 20px;
+    height: 20px;
+    border-radius: 50%;
+    border: 2px solid #1e7faf;
+    cursor: pointer;
+}
+
+.detalhes-med {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+    margin-right: auto;
+}
+
+.dosagem-med {
+    font-weight: 700;
+}
+
+.cta-final {
+    padding: 40px 35px;
+    border-top: 1px solid #cbd5e1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.secao {
+  padding: 56px 20px;
+  scroll-margin-top: 52px;
+}
+
+.secao-alt { background: #f1f5f9; }
+
+.campo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 0.9rem;
+}
+
+.campo input {
+  padding: 7px 10px;
+  border: 1.5px solid #475569;
+  border-radius: 6px;
+  font-size: 0.9rem;
+}
+
+.linha-dupla {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.btn-cadastro {
+  margin-top: auto;
+  padding: 9px 14px;
+  border: 1.5px solid #1e293b;
+  border-radius: 6px;
+  background: #e2e8f0;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+
+.mes-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+.mes-nav button {
+  border: 1px solid #94a3b8;
+  background: #f8fafc;
+  border-radius: 5px;
+  padding: 2px 8px;
+  cursor: pointer;
+}
+
+.grade-calendario {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 6px;
+  text-align: center;
+  font-size: 0.85rem;
+}
+
+.dia-semana {
+  font-weight: 700;
+  color: #64748b;
+  padding-bottom: 4px;
+}
+
+.dia {
+  padding: 6px 2px;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 3px;
+}
+
+.ponto-lembrete {
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #334155;
+}
+
+.calendario-box {
+  width: 100%;
+  max-width: 420px;
+  background: #fff;
+  border: 1.5px solid #334155;
+  border-radius: 10px;
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
